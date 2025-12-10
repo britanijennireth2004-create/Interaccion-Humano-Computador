@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --verdePalido: #98fb98;
+    --verde: #2ecc71;
+    --verdeClaro: #2ecc70bd;
+    --verdeMar: #2e8b57;
+    --azulClaro: #ADD8E6;
+    --azul: #3498db;
+    --azulAcero: #4682B4;
+    --blanco: #ffffff;
+    --grisClaro: #dddddd;
+    --gris: #d4d4d4;
+    --Beige: #f5f5dc;
+    --caqui: #f0e68c;
+    --marroClaro: #d2b48c;
+    --rojo: #e74c3c;
+    --grisOscuro: #1a1a1a;
+    --negro: #000000;
+}
+body {
+    background-color: var(--grisClaro);
+    font-family: Arial, sans-serif;
+    width: 100%;
+    margin: 0 auto;
+}
+header {
+    background-color: var(--verde);
+    width: 100%;
+}
+
+.encabezado {
+    border-bottom: 2px solid var(--verdeMar);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2vh;
+}
+
+.navegacion {
+    background-color: var(--blanco);
+    font-size: 100%;
+}
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 1em;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 2vh;
+}
+.menu a {
+    text-decoration: none;
+    color: var(--negro);
+}
+.menu a:hover {
+    color: var(--verdeMar);
+    text-decoration: underline;
+}
+.img1 {
+    width: 95vw;
+    height: 50vh;
+    object-fit: cover;
+}
+.contenedor1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 70%;
+    gap: 1em;
+    padding: 5vh;
+    background-color: var(--blanco);
+    border-radius: 0 100px 100px 0;
+    margin: 2vh auto 2vh 0;
+    border: 3px solid var(--verdeMar);
+}
+.contenedor2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 70%;
+    gap: 1em;
+    padding: 5vh;
+    background-color: var(--blanco);
+    border-radius: 100px 0 0 100px;
+    margin: auto 0 0 auto;
+    border: 3px solid var(--verdeMar);
+}
+.logo {
+    width: 40vh;
+    height: 40vh;
+    object-fit: cover;
+}
+.mapa {
+    width: 100%;
+    height: 30vh;
+    object-fit: cover;
+    border: 2px solid var(--gris);
+}
+.texto {
+    width: 60%;
+}
+.texto h1 {
+    font-size: 1.5em;
+    color: var(--azulAcero);
+    border-bottom: 1px solid var(--azulAcero);
+}
+.texto p {
+    font-size: 1em;
+    margin: 2vh;
+    width: 90%;
+}
+.imagen {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section1, .section2 {
+    display: flex;
+}
+.iniciarSesion {
+    width: 20%;
+    background-color: var(--verdePalido);
+    margin: 2vh auto;
+    border-radius: 20px;
+    text-align: center;
+    color: var(--verdeMar);
+    padding: 5vh ;
+    border: 3px solid var(--verdeMar);
+}
+.titulo {
+    width: 100%;
+    margin-bottom: 5vh;
+}
+.h2 {
+    font-size: 100%;
+}
+.input {
+    width: 90%;
+    border-width: 0 0 2px 0;
+    background-color: transparent;
+    margin-bottom: 3vh;
+    border-color: var(--verdeMar);
+}
+input:hover {
+    border-color: var(--verde);
+}
+.input:focus{
+    outline: none;
+}
+.input::placeholder{
+    color: var(--verdeMar);
+}
+.acceder {
+    background-color: var(--verde);
+    color: var(--verdePalido);
+    border: 1px solid var(--verdeMar);
+    border-bottom: 3px solid var(--verdeMar);
+    border-right: 3px solid var(--verdeMar);
+    padding: 1vh;
+    transition: ease 0.5s;
+    margin: 2vh;
+}
+.acceder:hover {
+    background-color: var(--verdeClaro);
+    color: var(--verdeMar);
+    border: 0;
+}
+.enlacesInicio {
+    font-size: 90%;
+}
+.enlacesInicio a {
+    color: var(--verdeMar);
+    text-decoration: none;
+    display: block;
+    margin: 2vh 0;
+}
+.enlacesInicio a:hover {
+    color: var(--verde);
+}
+.direccion {
+    list-style: none;
+    margin: 2vh auto;
+}
+.direccion li {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 1em;
+    padding: 0.5em;
+}
+.textarea {
+    resize: none;
+}
+footer {
+    background-color: var(--verde);
+    width: 100%;
+    margin-top: 2vh;
+    border-top: 2px solid var(--verdeMar);
+    padding: 2vh 5vh;
+    display: flex;
+}
+.contenedorPatita {
+    background-color: var(--gris);
+    width: 10%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    
+}
+.patita {
+    width: 100%;
+}
+.footer {
+    width: 80%;
+    border-left: 2px solid var(--gris);
+    margin: 0 5vh;
+    color: var(--grisOscuro);
+    padding: 5vh;
+}
+.logos {
+    width: 2%;
+    margin: 1vh;
+}
+
+/* Estilos para móviles (hasta 480px) */
+@media (max-width: 768px) {
+.encabezado h1 { font-size: 100%; }
+
+.section1, .section2 { display: block; }
+
+.contenedor1, .contenedor2 { width: 95%; padding: 10%;}
+
+.imagen { display: none; }
+
+.texto { width: 100%; }
+
+.texto h1 { font-size: 110%; }
+
+.texto p { font-size: 100%; margin: 5%; width: 90%;}
+
+.iniciarSesion { width: 70%; padding: 5%; }
+
+.titulo h1 { font-size: 170%; }
+
+.direccion li { justify-content: flex-start; }
+
+footer { padding: 2% 5%; display: flex; align-items: center; }
+
+.footer { padding: 2%; margin: 0 5%; width: 90%; }
+
+.contenedorPatita { width: 20%; }
+
+.logos { width: 10%; }
+}
+        
+/* Estilos para tablets (entre 481px y 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+
+.contenedor1, .contenedor2 { width: 90%; }
+
+.texto h1 { font-size: 130%; }
+
+.iniciarSesion { width: 55%; }
+
+.titulo h1 { font-size: 170%; }
+}
+        
+/* Estilos para pantallas medianas (entre 769px y 1024px) */
+@media (min-width: 769px) and (max-width: 800px) {
+.encabezado h1 { font-size: 150%; }
+
+.section1, .section2 { display: block; }
+
+.contenedor1, .contenedor2 { width: 90%; padding: 5%;}
+
+.logo { width: 30vh; height: 30vh;}
+
+.texto { width: 60%; }
+
+.texto h1 { font-size: 140%; }
+
+.texto p { font-size: 90%; margin: 5%; width: 95%; }
+
+.iniciarSesion { width: 50%; padding: 5%; }
+
+.titulo h1 { font-size: 170%; }
+
+.direccion li { justify-content: flex-end; }
+
+.mapa { height: 25vh; }
+
+footer { padding: 2% 5%; display: flex; align-items: center; }
+
+.footer { padding: 2%; margin: 0 5%; width: 90%; }
+
+.contenedorPatita { width: 20%; }
+
+.logos { width: 7%; }
+}
+
+/* Estilos para pantallas medianas (entre 801px y 1023px) */
+        
+/* Estilos para pantallas grandes (más de 1024px) */
+@media (min-width: 801px) {
+.encabezado h1 { font-size: 200%; }
+
+.contenedor1, .contenedor2 { width: 65%; }
+
+.iniciarSesion { width: 25%; padding: 3%; }
+
+.titulo h1 { font-size: 180%; }
+
+footer { display: flex; align-items: center;}
+.footer { padding: 5%; font-size: 120%; }
+
+.contenedorPatita { width: 10%; height: 10%; }
+
+.logos { width: 5%; }
+}

@@ -1,0 +1,11 @@
+document.write('<header>');
+document.write('<div class="encabezado">');
+document.write('<h1>VETERINARIA LUZ DEL MUNDO</h1>');
+document.write('</div>');
+document.write('<nav class="navegacion">');
+document.write('<ul class="menu">');
+document.write('<li><a href="#">Inicio</a></li>');
+document.write('<li><a href="#">Noticias</a></li>');
+document.write('</ul>');
+document.write('</nav>');
+document.write('</header>');
